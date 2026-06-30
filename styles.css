@@ -5,23 +5,23 @@
   font-family: 'Segoe UI', sans-serif;
 }
 a {
-    color: white;          /* Ou a cor que você quiser para o seu texto */
-    text-decoration: none; /* Isso remove o risco sublinhado */
+    color: white;          
+    text-decoration: none; 
 }
 
 body {
     margin: 0;
     padding: 0;
-    background-color: #0a0a0a; /* A tua cor de fundo escura */
+    background-color: #0a0a0a; 
     color: #ffffff;
     
-    /* ─── O SEGREDO DA CENTRALIZAÇÃO ─── */
-    display: flex;
-    flex-direction: column;         /* Garante que o Header fica no topo e o conteúdo abaixo */
-    justify-content: center;        /* Centra verticalmente */
-    align-items: center;            /* Centra horizontalmente */
     
-    min-height: 100vh;              /* Força o body a ter no MÍNIMO 100% da altura do ecrã */
+    display: flex;
+    flex-direction: column;         
+    justify-content: center;        
+    align-items: center;            
+    
+    min-height: 100vh;              
     box-sizing: border-box;
 }
 .secao {
@@ -63,7 +63,7 @@ line-height: 1.1;
   letter-spacing: -2px;
 }
 .principal h1 span {
-  color: #4d7cfe; /* Cor diferente para o nome */
+  color: #4d7cfe; 
 }
 .principal p {
   font-size: 24px;
